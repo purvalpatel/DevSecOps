@@ -20,3 +20,17 @@ Nuclei
    |
 OWSAP ZAP
 ```
+
+### Scanning multiple targets:
+Nuclei can handle bulk scanning by providing a list of targets. You can use a file containing multiple URLs.
+```
+nuclei -list urls.txt
+```
+
+### Network scan
+This will scan the entire subnet for network-related issues, such as open ports or misconfigured services.
+```
+nuclei -target 192.168.1.0/24
+```
+
+
