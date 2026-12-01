@@ -33,4 +33,6 @@ This will scan the entire subnet for network-related issues, such as open ports 
 nuclei -target 192.168.1.0/24
 ```
 
+We can use the Nuclei Templates:
 
+https://github.com/projectdiscovery/nuclei-templates
