@@ -1,4 +1,7 @@
-Scan for known CVEs and misconfigurations.
+# Nuclei
+
+- Scan for known CVEs and misconfigurations.
+- A fast, open-source security scanner by ProjectDiscovery that uses templates to find bugs and weak spots in websites, APIs, and servers.
 
 ### setup
 ```
